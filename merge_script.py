@@ -1,0 +1,1 @@
+#collecting words has been done.. theres almost 2,329,625 words in the database
